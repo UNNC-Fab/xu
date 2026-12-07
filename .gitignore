@@ -1,0 +1,15 @@
+# Blender backups and temporary outputs
+*.blend1
+*.blend2
+*.blend@
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Account support material is outside the design project
+Fusion_Education_Name_Correction.md
+Fusion_SheerID_Appeal_Ready.txt
+.env
+.env.*

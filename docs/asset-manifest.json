@@ -1,0 +1,47 @@
+[
+  {
+    "original_filename": "草稿.png",
+    "repository_path": "assets/sketches/initial-sketch.png",
+    "sha256": "ad0dd527f47e4f8ecc0c2923b0285687216958f3a19e444c997da7ca6a7d91fe"
+  },
+  {
+    "original_filename": "方案1.png",
+    "repository_path": "assets/concepts/proposal-01.png",
+    "sha256": "94152c6ad25b86127e4ccb0142383cb6ecdc2ceabe7d50a9457b98e5d54b0311"
+  },
+  {
+    "original_filename": "方案2.png",
+    "repository_path": "assets/concepts/proposal-02.png",
+    "sha256": "57674b58bb63dcab455841bdeb47b075c6214b83940b0cfefaf452ac34d7a199"
+  },
+  {
+    "original_filename": "废案1.png",
+    "repository_path": "assets/alternatives/alternative-01.png",
+    "sha256": "ad7ce75d4e76668560564d7c456e2b5a18fe07db74afd862b9e3a74b7c7b9ca0"
+  },
+  {
+    "original_filename": "废案2.png",
+    "repository_path": "assets/alternatives/alternative-02.png",
+    "sha256": "ee2f9866c6be732e971aa4529d1f39986d1cfcdd904d5ad3a3ae483166250225"
+  },
+  {
+    "original_filename": "废案3.png",
+    "repository_path": "assets/alternatives/alternative-03.png",
+    "sha256": "936ccceaf8c554cacee5da47549dffe880e005e4b244580fb0a93343b8cc8553"
+  },
+  {
+    "original_filename": "废案4.png",
+    "repository_path": "assets/alternatives/alternative-04.png",
+    "sha256": "4e407cad9f5c10da9276e63797f3f508460e5f3e19ff3ed1de7cff09c8b19765"
+  },
+  {
+    "original_filename": "骨架参考.jpg",
+    "repository_path": "assets/references/skeleton-reference.jpg",
+    "sha256": "6a0a7ffeb58da395d114b8338116e51dc53ac6fb5ea3d601c50772e3d991594a"
+  },
+  {
+    "original_filename": "方案投票结果.png",
+    "repository_path": "assets/evaluation/proposal-voting.png",
+    "sha256": "0734f4ae6aefe1560ca08aa88e79379700cf3d5f6351ae88dafc4e4ed217e020"
+  }
+]
